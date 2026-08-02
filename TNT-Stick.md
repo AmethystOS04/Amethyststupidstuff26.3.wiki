@@ -22,3 +22,4 @@
 - replace the **1** to enchant it more than lvl 1
 - make the item name unique by pasting `/give @s randomlogger:tnt_stick[custom_name=[{"text":"TNT Stick","bold":true,"italic":false,"color":"#ff0000","font":"minecraft:uniform"}],rarity=epic]`
 - add multishot with this: `/give @s randomlogger:tnt_stick[custom_name=[{"text":"TNT Stick","bold":true,"italic":false,"color":"#ff0000","font":"minecraft:uniform"}],rarity=epic,enchantments={multishot:1}]`
+
