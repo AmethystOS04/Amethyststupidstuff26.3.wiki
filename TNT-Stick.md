@@ -22,4 +22,13 @@
 - replace the **1** to enchant it more than lvl 1
 - make the item name unique by pasting `/give @s randomlogger:tnt_stick[custom_name=[{"text":"TNT Stick","bold":true,"italic":false,"color":"#ff0000","font":"minecraft:uniform"}],rarity=epic]`
 - add multishot with this: `/give @s randomlogger:tnt_stick[custom_name=[{"text":"TNT Stick","bold":true,"italic":false,"color":"#ff0000","font":"minecraft:uniform"}],rarity=epic,enchantments={multishot:1}]`
+## pictures
+- item texture
+<img width="176" height="176" alt="mcglint_11x_tnt_stick" src="https://github.com/user-attachments/assets/2bc7c895-bcbe-4913-8b59-5089249f7cb6" />
+- glinted
+<img width="160" height="160" alt="mcglint_11x_tnt_stick" src="https://github.com/user-attachments/assets/d1e978e9-1340-4e28-ad70-c3a72c022d4f" />
+- random version i made in figma
+<img width="117" height="137" alt="tntstickfigma" src="https://github.com/user-attachments/assets/743f07ee-1b39-4a2e-b928-e71ed9375a6a" />
+
+
 
