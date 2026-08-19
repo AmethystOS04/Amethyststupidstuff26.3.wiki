@@ -1,0 +1,8 @@
+# the log grenade shoots itself and when it hits something it spits out 5 logs from logsnormal.txt and beyblade.txt
+
+## features
+- the first item to have its own 3d model
+- spits out 5 logs on impact
+- went through 5 changes cuz i couldnt decide if it needed its own projectile class or not
+- the model had the wrong texture paths while testing
+- fixed when i finally finished off 2.1.4 b2
