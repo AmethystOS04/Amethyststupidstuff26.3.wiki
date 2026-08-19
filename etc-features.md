@@ -1,4 +1,4 @@
-# these are some features i felt like didnt need to be on the main bar
+# these are some features that dont have their separate wiki pages so i just threw them in here
 
 ## /log
 
