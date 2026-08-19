@@ -42,17 +42,9 @@ ___
 * sorry if the images look ass thats just how github embeded them
 ___
 
-**[MP3 Player](https://github.com/AmethystOS04/Amethyststupidstuff/wiki/MP3-Player)**
-* this was added because i was out of ideas and wanted to add it in
-* the feature has:
-* **/song**
-* **/song badapple**
-* **/song bliss**
-* more songs will be added after i find the 3rd fireball
+[Etc Features](https://github.com/AmethystOS04/Amethyststupidstuff/wiki/Etc-Features)
 
-* future updates should also included timed lyrics that sync to the song
-* maybe in a future update ill catch the cheese and find the 3rd fireball
-___
+* just click the link or smth im too lazy to yap about it
 
 [Startup Logs](https://github.com/AmethystOS04/Amethyststupidstuff/wiki/Startup-logs)
 * **startup logs were the first ever thing added to the mod back when it was still randomlogger**
