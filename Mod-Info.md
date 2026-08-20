@@ -4,8 +4,13 @@
 - all different kinds of tools
 - most notably the **TNT Stick**
 - theres also the Log Stick
+- and the wind wand
+- and the null sulfur block
 - and Fireball Launcher
 - theres also most of the cinnabar and sulfur blocks (they were meant for 1.21.11 so ill remove them in  one of the 26.2 versions)
+- theres also 2 commands
+- /song
+- /log
 - 26.2 support
 - 1.21.11 support
 - third fireball that became sentient
