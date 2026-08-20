@@ -38,7 +38,7 @@ do i have to explain this?
 
 ## /song
 
-/song has **4** subcommands
+/song has **5** subcommands
 think about it when you see /log has EIGHT fucking subcommands
 
 ### what are they?
@@ -47,6 +47,7 @@ think about it when you see /log has EIGHT fucking subcommands
 * **/song bliss**
 * **/song deep_below_the_code**
 * **/song everlasting_fun**
+* **/song the_only_thing_they_fear_is_you**
 
 ### song links
 
@@ -54,3 +55,4 @@ think about it when you see /log has EIGHT fucking subcommands
 * **[Everlasting Fun (KinitoPET Song)](https://www.youtube.com/watch?v=1MMQ_CAGgBg&list=RD1MMQ_CAGg)**
 * **[Bliss](https://www.youtube.com/watch?v=Ds7W52fnaN0&list=RDDs7W52fnaN0)**
 * **[Deep Below The Code](https://www.youtube.com/watch?v=45mhg6Xxdc4&list=RDDs7W52fnaN0)**
+* **[The Only Thing They Fear Is you](https://www.youtube.com/watch?v=kpnW68Q8ltc&list=RDkpnW68Q)**
