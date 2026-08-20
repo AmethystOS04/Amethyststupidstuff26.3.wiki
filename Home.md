@@ -54,18 +54,12 @@ ___
 
 ___
 
-**Log Command (no wiki page *yet*)**
-* **this adds a command that has all of these**
-* **/log**
-* **/log trace**
-* **(im just gonna put the subcommands from this)**
-* **debug**
-* **beyblade**
-* **info**
-* **warn**
-* **error**
-* **random**
+/log
+https://github.com/AmethystOS04/Amethyststupidstuff/wiki/-Log here click it
+___
 
+/song 
+https://github.com/AmethystOS04/Amethyststupidstuff/wiki/-song same deal
 ___
 ## Deep Below The Code (the inner)
 
