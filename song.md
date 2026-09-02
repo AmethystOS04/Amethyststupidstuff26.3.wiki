@@ -1,4 +1,4 @@
-/song has **5** subcommands
+/song has **7** subcommands
 think about it when you see /log has EIGHT fucking subcommands
 
 ### what are they?
