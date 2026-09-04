@@ -1,1 +1,1 @@
-3rd fireball may be with the cheese
+2.1.4 drops on september 5 2026 on modrinth and curseforge
