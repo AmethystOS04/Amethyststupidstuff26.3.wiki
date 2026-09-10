@@ -1,1 +1,1 @@
-2.1.4 drops on september 5 2026 on modrinth and curseforge
+2.1.4 is out
