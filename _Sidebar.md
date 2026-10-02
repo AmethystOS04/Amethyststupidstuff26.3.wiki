@@ -6,3 +6,6 @@ legacy because tnt stick will be replacing its spot
 tho a new item will carry its legacy
 its called "TNT Stick - Legacy"
 :)
+
+
+
