@@ -1,0 +1,1 @@
+copying from tnt stick page cuz its the exact same thing lmao
