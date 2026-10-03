@@ -1,5 +1,9 @@
 # the tnt stick is a stick that has tnt on it
 
+# LEGACY ITEM
+PLEASE CHECK THE LEGACY SIDEBAR FOR MORE INFO
+THANKS
+
 ## key features
 
 - shoots 2 tnt cuz thats how its coded lmfao
